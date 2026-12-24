@@ -1,0 +1,9 @@
+PromotionID,PromotionName,PromotionType,NominalDiscountPct
+1,No Offer,None,0
+2,Everyday Savings,Item discount,5
+3,Weekend Deal,Item discount,10
+4,Festive Special,Item discount,15
+5,New Customer Offer,Item discount,12
+6,Flash Sale,Item discount,20
+7,Member Offer,Item discount,8
+8,Free Delivery,Delivery discount,0

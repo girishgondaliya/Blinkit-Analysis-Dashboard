@@ -1,0 +1,7 @@
+PaymentMethodID,PaymentMethod,PaymentType
+1,UPI,Digital
+2,Credit Card,Digital
+3,Debit Card,Digital
+4,Cash on Delivery,Cash
+5,Wallet,Digital
+6,Net Banking,Digital

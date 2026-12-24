@@ -1,0 +1,370 @@
+ProductID,SKU,ProductName,Category,Subcategory,Brand,PackSize,ReferenceMRP,ReferenceUnitCost,StorageType
+1,SKU00001,Fresh Harvest Banana (500 g),Fruits & Vegetables,Fresh Fruits,Fresh Harvest,500 g,40.00,27.77,Perishable
+2,SKU00002,Fresh Harvest Banana (1 kg),Fruits & Vegetables,Fresh Fruits,Fresh Harvest,1 kg,75.00,43.07,Perishable
+3,SKU00003,Fresh Harvest Banana (2 kg),Fruits & Vegetables,Fresh Fruits,Fresh Harvest,2 kg,133.00,98.33,Perishable
+4,SKU00004,Farm Basket Banana (500 g),Fruits & Vegetables,Fresh Fruits,Farm Basket,500 g,37.00,22.87,Perishable
+5,SKU00005,Farm Basket Banana (1 kg),Fruits & Vegetables,Fresh Fruits,Farm Basket,1 kg,69.00,40.16,Perishable
+6,SKU00006,Farm Basket Banana (2 kg),Fruits & Vegetables,Fresh Fruits,Farm Basket,2 kg,122.00,88.35,Perishable
+7,SKU00007,Fresh Harvest Apple (500 g),Fruits & Vegetables,Fresh Fruits,Fresh Harvest,500 g,84.00,49.66,Perishable
+8,SKU00008,Fresh Harvest Apple (1 kg),Fruits & Vegetables,Fresh Fruits,Fresh Harvest,1 kg,159.00,89.47,Perishable
+9,SKU00009,Fresh Harvest Apple (2 kg),Fruits & Vegetables,Fresh Fruits,Fresh Harvest,2 kg,300.00,223.69,Perishable
+10,SKU00010,Farm Basket Apple (500 g),Fruits & Vegetables,Fresh Fruits,Farm Basket,500 g,111.00,83.82,Perishable
+11,SKU00011,Farm Basket Apple (1 kg),Fruits & Vegetables,Fresh Fruits,Farm Basket,1 kg,210.00,157.35,Perishable
+12,SKU00012,Farm Basket Apple (2 kg),Fruits & Vegetables,Fresh Fruits,Farm Basket,2 kg,396.00,266.44,Perishable
+13,SKU00013,Fresh Harvest Orange (500 g),Fruits & Vegetables,Fresh Fruits,Fresh Harvest,500 g,53.00,41.53,Perishable
+14,SKU00014,Fresh Harvest Orange (1 kg),Fruits & Vegetables,Fresh Fruits,Fresh Harvest,1 kg,96.00,72.19,Perishable
+15,SKU00015,Fresh Harvest Orange (2 kg),Fruits & Vegetables,Fresh Fruits,Fresh Harvest,2 kg,183.00,142.54,Perishable
+16,SKU00016,Farm Basket Orange (500 g),Fruits & Vegetables,Fresh Fruits,Farm Basket,500 g,54.00,32.44,Perishable
+17,SKU00017,Farm Basket Orange (1 kg),Fruits & Vegetables,Fresh Fruits,Farm Basket,1 kg,99.00,66.60,Perishable
+18,SKU00018,Farm Basket Orange (2 kg),Fruits & Vegetables,Fresh Fruits,Farm Basket,2 kg,188.00,106.74,Perishable
+19,SKU00019,Fresh Harvest Tomato (500 g),Fruits & Vegetables,Vegetables,Fresh Harvest,500 g,33.00,24.08,Perishable
+20,SKU00020,Fresh Harvest Tomato (1 kg),Fruits & Vegetables,Vegetables,Fresh Harvest,1 kg,61.00,36.60,Perishable
+21,SKU00021,Fresh Harvest Tomato (2 kg),Fruits & Vegetables,Vegetables,Fresh Harvest,2 kg,108.00,65.99,Perishable
+22,SKU00022,Farm Basket Tomato (500 g),Fruits & Vegetables,Vegetables,Farm Basket,500 g,39.00,22.31,Perishable
+23,SKU00023,Farm Basket Tomato (1 kg),Fruits & Vegetables,Vegetables,Farm Basket,1 kg,73.00,55.68,Perishable
+24,SKU00024,Farm Basket Tomato (2 kg),Fruits & Vegetables,Vegetables,Farm Basket,2 kg,129.00,92.77,Perishable
+25,SKU00025,Fresh Harvest Potato (500 g),Fruits & Vegetables,Vegetables,Fresh Harvest,500 g,26.00,17.71,Perishable
+26,SKU00026,Fresh Harvest Potato (1 kg),Fruits & Vegetables,Vegetables,Fresh Harvest,1 kg,47.00,33.28,Perishable
+27,SKU00027,Fresh Harvest Potato (2 kg),Fruits & Vegetables,Vegetables,Fresh Harvest,2 kg,83.00,62.61,Perishable
+28,SKU00028,Farm Basket Potato (500 g),Fruits & Vegetables,Vegetables,Farm Basket,500 g,22.00,12.96,Perishable
+29,SKU00029,Farm Basket Potato (1 kg),Fruits & Vegetables,Vegetables,Farm Basket,1 kg,40.00,30.91,Perishable
+30,SKU00030,Farm Basket Potato (2 kg),Fruits & Vegetables,Vegetables,Farm Basket,2 kg,72.00,44.52,Perishable
+31,SKU00031,Fresh Harvest Onion (500 g),Fruits & Vegetables,Vegetables,Fresh Harvest,500 g,34.00,23.07,Perishable
+32,SKU00032,Fresh Harvest Onion (1 kg),Fruits & Vegetables,Vegetables,Fresh Harvest,1 kg,64.00,48.85,Perishable
+33,SKU00033,Fresh Harvest Onion (2 kg),Fruits & Vegetables,Vegetables,Fresh Harvest,2 kg,118.00,80.10,Perishable
+34,SKU00034,Farm Basket Onion (500 g),Fruits & Vegetables,Vegetables,Farm Basket,500 g,36.00,27.22,Perishable
+35,SKU00035,Farm Basket Onion (1 kg),Fruits & Vegetables,Vegetables,Farm Basket,1 kg,66.00,43.30,Perishable
+36,SKU00036,Farm Basket Onion (2 kg),Fruits & Vegetables,Vegetables,Farm Basket,2 kg,122.00,81.43,Perishable
+37,SKU00037,Fresh Harvest Capsicum (250 g),Fruits & Vegetables,Vegetables,Fresh Harvest,250 g,40.00,24.94,Perishable
+38,SKU00038,Fresh Harvest Capsicum (500 g),Fruits & Vegetables,Vegetables,Fresh Harvest,500 g,72.00,53.01,Perishable
+39,SKU00039,Fresh Harvest Capsicum (1 kg),Fruits & Vegetables,Vegetables,Fresh Harvest,1 kg,130.00,98.53,Perishable
+40,SKU00040,Farm Basket Capsicum (250 g),Fruits & Vegetables,Vegetables,Farm Basket,250 g,48.00,29.60,Perishable
+41,SKU00041,Farm Basket Capsicum (500 g),Fruits & Vegetables,Vegetables,Farm Basket,500 g,86.00,66.76,Perishable
+42,SKU00042,Farm Basket Capsicum (1 kg),Fruits & Vegetables,Vegetables,Farm Basket,1 kg,155.00,117.46,Perishable
+43,SKU00043,Fresh Harvest Spinach (100 g),Fruits & Vegetables,Leafy Greens,Fresh Harvest,100 g,23.00,17.81,Perishable
+44,SKU00044,Fresh Harvest Spinach (250 g),Fruits & Vegetables,Leafy Greens,Fresh Harvest,250 g,41.00,28.93,Perishable
+45,SKU00045,Fresh Harvest Spinach (500 g),Fruits & Vegetables,Leafy Greens,Fresh Harvest,500 g,70.00,44.37,Perishable
+46,SKU00046,Farm Basket Spinach (100 g),Fruits & Vegetables,Leafy Greens,Farm Basket,100 g,23.00,18.10,Perishable
+47,SKU00047,Farm Basket Spinach (250 g),Fruits & Vegetables,Leafy Greens,Farm Basket,250 g,41.00,29.31,Perishable
+48,SKU00048,Farm Basket Spinach (500 g),Fruits & Vegetables,Leafy Greens,Farm Basket,500 g,70.00,40.84,Perishable
+49,SKU00049,Amul Toned Milk (500 ml),Dairy & Bakery,Milk,Amul,500 ml,24.00,14.63,Perishable
+50,SKU00050,Amul Toned Milk (1 L),Dairy & Bakery,Milk,Amul,1 L,47.00,28.81,Perishable
+51,SKU00051,Amul Toned Milk (2 L),Dairy & Bakery,Milk,Amul,2 L,93.00,55.26,Perishable
+52,SKU00052,Mother Dairy Toned Milk (500 ml),Dairy & Bakery,Milk,Mother Dairy,500 ml,33.00,19.83,Perishable
+53,SKU00053,Mother Dairy Toned Milk (1 L),Dairy & Bakery,Milk,Mother Dairy,1 L,63.00,39.41,Perishable
+54,SKU00054,Mother Dairy Toned Milk (2 L),Dairy & Bakery,Milk,Mother Dairy,2 L,124.00,83.28,Perishable
+55,SKU00055,Nandini Toned Milk (500 ml),Dairy & Bakery,Milk,Nandini,500 ml,26.00,19.23,Perishable
+56,SKU00056,Nandini Toned Milk (1 L),Dairy & Bakery,Milk,Nandini,1 L,50.00,38.00,Perishable
+57,SKU00057,Nandini Toned Milk (2 L),Dairy & Bakery,Milk,Nandini,2 L,97.00,66.42,Perishable
+58,SKU00058,Amul Curd (200 g),Dairy & Bakery,Curd & Yogurt,Amul,200 g,26.00,16.20,Perishable
+59,SKU00059,Amul Curd (400 g),Dairy & Bakery,Curd & Yogurt,Amul,400 g,48.00,37.70,Perishable
+60,SKU00060,Amul Curd (1 kg),Dairy & Bakery,Curd & Yogurt,Amul,1 kg,107.00,61.96,Perishable
+61,SKU00061,Mother Dairy Curd (200 g),Dairy & Bakery,Curd & Yogurt,Mother Dairy,200 g,27.00,19.29,Perishable
+62,SKU00062,Mother Dairy Curd (400 g),Dairy & Bakery,Curd & Yogurt,Mother Dairy,400 g,49.00,37.46,Perishable
+63,SKU00063,Mother Dairy Curd (1 kg),Dairy & Bakery,Curd & Yogurt,Mother Dairy,1 kg,109.00,72.24,Perishable
+64,SKU00064,Nestle Curd (200 g),Dairy & Bakery,Curd & Yogurt,Nestle,200 g,24.00,16.88,Perishable
+65,SKU00065,Nestle Curd (400 g),Dairy & Bakery,Curd & Yogurt,Nestle,400 g,44.00,26.28,Perishable
+66,SKU00066,Nestle Curd (1 kg),Dairy & Bakery,Curd & Yogurt,Nestle,1 kg,98.00,57.49,Perishable
+67,SKU00067,Amul Paneer (100 g),Dairy & Bakery,Cheese & Paneer,Amul,100 g,59.00,42.79,Perishable
+68,SKU00068,Amul Paneer (200 g),Dairy & Bakery,Cheese & Paneer,Amul,200 g,112.00,70.73,Perishable
+69,SKU00069,Amul Paneer (500 g),Dairy & Bakery,Cheese & Paneer,Amul,500 g,261.00,167.84,Perishable
+70,SKU00070,Mother Dairy Paneer (100 g),Dairy & Bakery,Cheese & Paneer,Mother Dairy,100 g,52.00,38.42,Perishable
+71,SKU00071,Mother Dairy Paneer (200 g),Dairy & Bakery,Cheese & Paneer,Mother Dairy,200 g,100.00,65.43,Perishable
+72,SKU00072,Mother Dairy Paneer (500 g),Dairy & Bakery,Cheese & Paneer,Mother Dairy,500 g,233.00,145.40,Perishable
+73,SKU00073,Milky Mist Paneer (100 g),Dairy & Bakery,Cheese & Paneer,Milky Mist,100 g,57.00,34.94,Perishable
+74,SKU00074,Milky Mist Paneer (200 g),Dairy & Bakery,Cheese & Paneer,Milky Mist,200 g,108.00,65.58,Perishable
+75,SKU00075,Milky Mist Paneer (500 g),Dairy & Bakery,Cheese & Paneer,Milky Mist,500 g,253.00,187.78,Perishable
+76,SKU00076,Britannia Whole Wheat Bread (200 g),Dairy & Bakery,Bread,Britannia,200 g,25.00,18.04,Perishable
+77,SKU00077,Britannia Whole Wheat Bread (400 g),Dairy & Bakery,Bread,Britannia,400 g,44.00,25.68,Perishable
+78,SKU00078,Britannia Whole Wheat Bread (600 g),Dairy & Bakery,Bread,Britannia,600 g,67.00,45.61,Perishable
+79,SKU00079,Modern Whole Wheat Bread (200 g),Dairy & Bakery,Bread,Modern,200 g,27.00,18.72,Perishable
+80,SKU00080,Modern Whole Wheat Bread (400 g),Dairy & Bakery,Bread,Modern,400 g,47.00,27.73,Perishable
+81,SKU00081,Modern Whole Wheat Bread (600 g),Dairy & Bakery,Bread,Modern,600 g,72.00,46.55,Perishable
+82,SKU00082,Harvest Gold Whole Wheat Bread (200 g),Dairy & Bakery,Bread,Harvest Gold,200 g,23.00,17.72,Perishable
+83,SKU00083,Harvest Gold Whole Wheat Bread (400 g),Dairy & Bakery,Bread,Harvest Gold,400 g,42.00,31.77,Perishable
+84,SKU00084,Harvest Gold Whole Wheat Bread (600 g),Dairy & Bakery,Bread,Harvest Gold,600 g,63.00,37.37,Perishable
+85,SKU00085,Amul Salted Butter (100 g),Dairy & Bakery,Butter,Amul,100 g,52.00,40.74,Perishable
+86,SKU00086,Amul Salted Butter (200 g),Dairy & Bakery,Butter,Amul,200 g,99.00,58.14,Perishable
+87,SKU00087,Amul Salted Butter (500 g),Dairy & Bakery,Butter,Amul,500 g,233.00,148.80,Perishable
+88,SKU00088,Mother Dairy Salted Butter (100 g),Dairy & Bakery,Butter,Mother Dairy,100 g,54.00,36.37,Perishable
+89,SKU00089,Mother Dairy Salted Butter (200 g),Dairy & Bakery,Butter,Mother Dairy,200 g,104.00,79.14,Perishable
+90,SKU00090,Mother Dairy Salted Butter (500 g),Dairy & Bakery,Butter,Mother Dairy,500 g,244.00,190.96,Perishable
+91,SKU00091,Milky Mist Salted Butter (100 g),Dairy & Bakery,Butter,Milky Mist,100 g,52.00,33.87,Perishable
+92,SKU00092,Milky Mist Salted Butter (200 g),Dairy & Bakery,Butter,Milky Mist,200 g,100.00,56.17,Perishable
+93,SKU00093,Milky Mist Salted Butter (500 g),Dairy & Bakery,Butter,Milky Mist,500 g,235.00,162.61,Perishable
+94,SKU00094,Farm Basket Farm Eggs (6 pcs),Dairy & Bakery,Eggs,Farm Basket,6 pcs,61.00,40.36,Perishable
+95,SKU00095,Farm Basket Farm Eggs (12 pcs),Dairy & Bakery,Eggs,Farm Basket,12 pcs,114.00,80.89,Perishable
+96,SKU00096,Farm Basket Farm Eggs (30 pcs),Dairy & Bakery,Eggs,Farm Basket,30 pcs,274.00,177.59,Perishable
+97,SKU00097,Daily Fresh Farm Eggs (6 pcs),Dairy & Bakery,Eggs,Daily Fresh,6 pcs,50.00,31.39,Perishable
+98,SKU00098,Daily Fresh Farm Eggs (12 pcs),Dairy & Bakery,Eggs,Daily Fresh,12 pcs,95.00,74.44,Perishable
+99,SKU00099,Daily Fresh Farm Eggs (30 pcs),Dairy & Bakery,Eggs,Daily Fresh,30 pcs,227.00,159.54,Perishable
+100,SKU00100,Lay’s Potato Chips (52 g),Snacks & Beverages,Chips,Lay’s,52 g,17.00,12.22,Non-perishable
+101,SKU00101,Lay’s Potato Chips (100 g),Snacks & Beverages,Chips,Lay’s,100 g,35.00,23.31,Non-perishable
+102,SKU00102,Lay’s Potato Chips (150 g),Snacks & Beverages,Chips,Lay’s,150 g,52.00,35.45,Non-perishable
+103,SKU00103,Bingo Potato Chips (52 g),Snacks & Beverages,Chips,Bingo,52 g,20.00,13.21,Non-perishable
+104,SKU00104,Bingo Potato Chips (100 g),Snacks & Beverages,Chips,Bingo,100 g,40.00,25.78,Non-perishable
+105,SKU00105,Bingo Potato Chips (150 g),Snacks & Beverages,Chips,Bingo,150 g,60.00,40.26,Non-perishable
+106,SKU00106,Balaji Potato Chips (52 g),Snacks & Beverages,Chips,Balaji,52 g,23.00,15.57,Non-perishable
+107,SKU00107,Balaji Potato Chips (100 g),Snacks & Beverages,Chips,Balaji,100 g,45.00,26.87,Non-perishable
+108,SKU00108,Balaji Potato Chips (150 g),Snacks & Beverages,Chips,Balaji,150 g,68.00,52.35,Non-perishable
+109,SKU00109,Britannia Cream Biscuits (60 g),Snacks & Beverages,Biscuits,Britannia,60 g,17.00,12.07,Non-perishable
+110,SKU00110,Britannia Cream Biscuits (120 g),Snacks & Beverages,Biscuits,Britannia,120 g,34.00,19.12,Non-perishable
+111,SKU00111,Britannia Cream Biscuits (300 g),Snacks & Beverages,Biscuits,Britannia,300 g,74.00,42.31,Non-perishable
+112,SKU00112,Parle Cream Biscuits (60 g),Snacks & Beverages,Biscuits,Parle,60 g,15.00,9.98,Non-perishable
+113,SKU00113,Parle Cream Biscuits (120 g),Snacks & Beverages,Biscuits,Parle,120 g,30.00,21.74,Non-perishable
+114,SKU00114,Parle Cream Biscuits (300 g),Snacks & Beverages,Biscuits,Parle,300 g,66.00,38.33,Non-perishable
+115,SKU00115,Sunfeast Cream Biscuits (60 g),Snacks & Beverages,Biscuits,Sunfeast,60 g,17.00,12.92,Non-perishable
+116,SKU00116,Sunfeast Cream Biscuits (120 g),Snacks & Beverages,Biscuits,Sunfeast,120 g,34.00,22.63,Non-perishable
+117,SKU00117,Sunfeast Cream Biscuits (300 g),Snacks & Beverages,Biscuits,Sunfeast,300 g,74.00,55.70,Non-perishable
+118,SKU00118,Maggi Instant Noodles (70 g),Snacks & Beverages,Noodles,Maggi,70 g,13.00,8.73,Non-perishable
+119,SKU00119,Maggi Instant Noodles (140 g),Snacks & Beverages,Noodles,Maggi,140 g,27.00,16.93,Non-perishable
+120,SKU00120,Maggi Instant Noodles (280 g),Snacks & Beverages,Noodles,Maggi,280 g,52.00,36.20,Non-perishable
+121,SKU00121,Yippee Instant Noodles (70 g),Snacks & Beverages,Noodles,Yippee,70 g,16.00,10.84,Non-perishable
+122,SKU00122,Yippee Instant Noodles (140 g),Snacks & Beverages,Noodles,Yippee,140 g,33.00,24.38,Non-perishable
+123,SKU00123,Yippee Instant Noodles (280 g),Snacks & Beverages,Noodles,Yippee,280 g,64.00,47.23,Non-perishable
+124,SKU00124,Top Ramen Instant Noodles (70 g),Snacks & Beverages,Noodles,Top Ramen,70 g,14.00,8.99,Non-perishable
+125,SKU00125,Top Ramen Instant Noodles (140 g),Snacks & Beverages,Noodles,Top Ramen,140 g,28.00,20.03,Non-perishable
+126,SKU00126,Top Ramen Instant Noodles (280 g),Snacks & Beverages,Noodles,Top Ramen,280 g,55.00,43.34,Non-perishable
+127,SKU00127,Coca-Cola Cola (250 ml),Snacks & Beverages,Soft Drinks,Coca-Cola,250 ml,18.00,13.17,Non-perishable
+128,SKU00128,Coca-Cola Cola (750 ml),Snacks & Beverages,Soft Drinks,Coca-Cola,750 ml,42.00,31.46,Non-perishable
+129,SKU00129,Coca-Cola Cola (2 L),Snacks & Beverages,Soft Drinks,Coca-Cola,2 L,92.00,58.14,Non-perishable
+130,SKU00130,Pepsi Cola (250 ml),Snacks & Beverages,Soft Drinks,Pepsi,250 ml,18.00,13.08,Non-perishable
+131,SKU00131,Pepsi Cola (750 ml),Snacks & Beverages,Soft Drinks,Pepsi,750 ml,40.00,26.00,Non-perishable
+132,SKU00132,Pepsi Cola (2 L),Snacks & Beverages,Soft Drinks,Pepsi,2 L,88.00,54.51,Non-perishable
+133,SKU00133,Thums Up Cola (250 ml),Snacks & Beverages,Soft Drinks,Thums Up,250 ml,19.00,14.12,Non-perishable
+134,SKU00134,Thums Up Cola (750 ml),Snacks & Beverages,Soft Drinks,Thums Up,750 ml,43.00,32.67,Non-perishable
+135,SKU00135,Thums Up Cola (2 L),Snacks & Beverages,Soft Drinks,Thums Up,2 L,96.00,69.88,Non-perishable
+136,SKU00136,Real Mixed Fruit Juice (200 ml),Snacks & Beverages,Juice,Real,200 ml,26.00,19.35,Non-perishable
+137,SKU00137,Real Mixed Fruit Juice (500 ml),Snacks & Beverages,Juice,Real,500 ml,61.00,43.67,Non-perishable
+138,SKU00138,Real Mixed Fruit Juice (1 L),Snacks & Beverages,Juice,Real,1 L,117.00,77.07,Non-perishable
+139,SKU00139,Tropicana Mixed Fruit Juice (200 ml),Snacks & Beverages,Juice,Tropicana,200 ml,29.00,17.73,Non-perishable
+140,SKU00140,Tropicana Mixed Fruit Juice (500 ml),Snacks & Beverages,Juice,Tropicana,500 ml,71.00,54.58,Non-perishable
+141,SKU00141,Tropicana Mixed Fruit Juice (1 L),Snacks & Beverages,Juice,Tropicana,1 L,136.00,80.51,Non-perishable
+142,SKU00142,B Natural Mixed Fruit Juice (200 ml),Snacks & Beverages,Juice,B Natural,200 ml,21.00,16.50,Non-perishable
+143,SKU00143,B Natural Mixed Fruit Juice (500 ml),Snacks & Beverages,Juice,B Natural,500 ml,51.00,39.18,Non-perishable
+144,SKU00144,B Natural Mixed Fruit Juice (1 L),Snacks & Beverages,Juice,B Natural,1 L,97.00,67.73,Non-perishable
+145,SKU00145,Tata Tea Tea (100 g),Snacks & Beverages,Tea & Coffee,Tata Tea,100 g,61.00,40.19,Non-perishable
+146,SKU00146,Tata Tea Tea (250 g),Snacks & Beverages,Tea & Coffee,Tata Tea,250 g,140.00,97.18,Non-perishable
+147,SKU00147,Tata Tea Tea (500 g),Snacks & Beverages,Tea & Coffee,Tata Tea,500 g,274.00,168.73,Non-perishable
+148,SKU00148,Red Label Tea (100 g),Snacks & Beverages,Tea & Coffee,Red Label,100 g,60.00,44.23,Non-perishable
+149,SKU00149,Red Label Tea (250 g),Snacks & Beverages,Tea & Coffee,Red Label,250 g,140.00,97.67,Non-perishable
+150,SKU00150,Red Label Tea (500 g),Snacks & Beverages,Tea & Coffee,Red Label,500 g,273.00,214.98,Non-perishable
+151,SKU00151,Wagh Bakri Tea (100 g),Snacks & Beverages,Tea & Coffee,Wagh Bakri,100 g,48.00,35.83,Non-perishable
+152,SKU00152,Wagh Bakri Tea (250 g),Snacks & Beverages,Tea & Coffee,Wagh Bakri,250 g,110.00,76.36,Non-perishable
+153,SKU00153,Wagh Bakri Tea (500 g),Snacks & Beverages,Tea & Coffee,Wagh Bakri,500 g,216.00,139.91,Non-perishable
+154,SKU00154,India Gate Basmati Rice (1 kg),Staples & Cooking,Rice,India Gate,1 kg,121.00,90.04,Non-perishable
+155,SKU00155,India Gate Basmati Rice (2 kg),Staples & Cooking,Rice,India Gate,2 kg,231.00,163.99,Non-perishable
+156,SKU00156,India Gate Basmati Rice (5 kg),Staples & Cooking,Rice,India Gate,5 kg,536.00,389.27,Non-perishable
+157,SKU00157,Daawat Basmati Rice (1 kg),Staples & Cooking,Rice,Daawat,1 kg,98.00,63.82,Non-perishable
+158,SKU00158,Daawat Basmati Rice (2 kg),Staples & Cooking,Rice,Daawat,2 kg,188.00,141.60,Non-perishable
+159,SKU00159,Daawat Basmati Rice (5 kg),Staples & Cooking,Rice,Daawat,5 kg,437.00,336.72,Non-perishable
+160,SKU00160,Fortune Basmati Rice (1 kg),Staples & Cooking,Rice,Fortune,1 kg,107.00,74.94,Non-perishable
+161,SKU00161,Fortune Basmati Rice (2 kg),Staples & Cooking,Rice,Fortune,2 kg,204.00,146.75,Non-perishable
+162,SKU00162,Fortune Basmati Rice (5 kg),Staples & Cooking,Rice,Fortune,5 kg,474.00,355.78,Non-perishable
+163,SKU00163,Aashirvaad Wheat Atta (1 kg),Staples & Cooking,Flour,Aashirvaad,1 kg,51.00,33.64,Non-perishable
+164,SKU00164,Aashirvaad Wheat Atta (5 kg),Staples & Cooking,Flour,Aashirvaad,5 kg,219.00,170.71,Non-perishable
+165,SKU00165,Aashirvaad Wheat Atta (10 kg),Staples & Cooking,Flour,Aashirvaad,10 kg,417.00,321.02,Non-perishable
+166,SKU00166,Fortune Wheat Atta (1 kg),Staples & Cooking,Flour,Fortune,1 kg,62.00,37.31,Non-perishable
+167,SKU00167,Fortune Wheat Atta (5 kg),Staples & Cooking,Flour,Fortune,5 kg,270.00,155.76,Non-perishable
+168,SKU00168,Fortune Wheat Atta (10 kg),Staples & Cooking,Flour,Fortune,10 kg,513.00,303.64,Non-perishable
+169,SKU00169,Pillsbury Wheat Atta (1 kg),Staples & Cooking,Flour,Pillsbury,1 kg,70.00,55.20,Non-perishable
+170,SKU00170,Pillsbury Wheat Atta (5 kg),Staples & Cooking,Flour,Pillsbury,5 kg,301.00,199.99,Non-perishable
+171,SKU00171,Pillsbury Wheat Atta (10 kg),Staples & Cooking,Flour,Pillsbury,10 kg,574.00,441.65,Non-perishable
+172,SKU00172,Tata Sampann Toor Dal (500 g),Staples & Cooking,Pulses,Tata Sampann,500 g,77.00,57.43,Non-perishable
+173,SKU00173,Tata Sampann Toor Dal (1 kg),Staples & Cooking,Pulses,Tata Sampann,1 kg,145.00,112.82,Non-perishable
+174,SKU00174,Tata Sampann Toor Dal (2 kg),Staples & Cooking,Pulses,Tata Sampann,2 kg,281.00,178.29,Non-perishable
+175,SKU00175,Fortune Toor Dal (500 g),Staples & Cooking,Pulses,Fortune,500 g,78.00,51.46,Non-perishable
+176,SKU00176,Fortune Toor Dal (1 kg),Staples & Cooking,Pulses,Fortune,1 kg,148.00,104.44,Non-perishable
+177,SKU00177,Fortune Toor Dal (2 kg),Staples & Cooking,Pulses,Fortune,2 kg,286.00,199.13,Non-perishable
+178,SKU00178,Fresh Harvest Toor Dal (500 g),Staples & Cooking,Pulses,Fresh Harvest,500 g,83.00,54.88,Non-perishable
+179,SKU00179,Fresh Harvest Toor Dal (1 kg),Staples & Cooking,Pulses,Fresh Harvest,1 kg,156.00,119.29,Non-perishable
+180,SKU00180,Fresh Harvest Toor Dal (2 kg),Staples & Cooking,Pulses,Fresh Harvest,2 kg,302.00,173.26,Non-perishable
+181,SKU00181,Fortune Sunflower Oil (500 ml),Staples & Cooking,Oil,Fortune,500 ml,75.00,56.66,Non-perishable
+182,SKU00182,Fortune Sunflower Oil (1 L),Staples & Cooking,Oil,Fortune,1 L,145.00,105.11,Non-perishable
+183,SKU00183,Fortune Sunflower Oil (5 L),Staples & Cooking,Oil,Fortune,5 L,697.00,396.39,Non-perishable
+184,SKU00184,Saffola Sunflower Oil (500 ml),Staples & Cooking,Oil,Saffola,500 ml,65.00,41.76,Non-perishable
+185,SKU00185,Saffola Sunflower Oil (1 L),Staples & Cooking,Oil,Saffola,1 L,125.00,80.00,Non-perishable
+186,SKU00186,Saffola Sunflower Oil (5 L),Staples & Cooking,Oil,Saffola,5 L,600.00,443.25,Non-perishable
+187,SKU00187,Dhara Sunflower Oil (500 ml),Staples & Cooking,Oil,Dhara,500 ml,63.00,49.37,Non-perishable
+188,SKU00188,Dhara Sunflower Oil (1 L),Staples & Cooking,Oil,Dhara,1 L,121.00,78.91,Non-perishable
+189,SKU00189,Dhara Sunflower Oil (5 L),Staples & Cooking,Oil,Dhara,5 L,583.00,381.95,Non-perishable
+190,SKU00190,Everest Turmeric Powder (50 g),Staples & Cooking,Spices,Everest,50 g,30.00,23.56,Non-perishable
+191,SKU00191,Everest Turmeric Powder (100 g),Staples & Cooking,Spices,Everest,100 g,54.00,33.07,Non-perishable
+192,SKU00192,Everest Turmeric Powder (200 g),Staples & Cooking,Spices,Everest,200 g,102.00,70.41,Non-perishable
+193,SKU00193,MDH Turmeric Powder (50 g),Staples & Cooking,Spices,MDH,50 g,30.00,23.44,Non-perishable
+194,SKU00194,MDH Turmeric Powder (100 g),Staples & Cooking,Spices,MDH,100 g,54.00,41.76,Non-perishable
+195,SKU00195,MDH Turmeric Powder (200 g),Staples & Cooking,Spices,MDH,200 g,102.00,76.57,Non-perishable
+196,SKU00196,Catch Turmeric Powder (50 g),Staples & Cooking,Spices,Catch,50 g,23.00,16.74,Non-perishable
+197,SKU00197,Catch Turmeric Powder (100 g),Staples & Cooking,Spices,Catch,100 g,42.00,29.56,Non-perishable
+198,SKU00198,Catch Turmeric Powder (200 g),Staples & Cooking,Spices,Catch,200 g,79.00,48.66,Non-perishable
+199,SKU00199,Madhur Sugar (500 g),Staples & Cooking,Sugar & Salt,Madhur,500 g,28.00,17.78,Non-perishable
+200,SKU00200,Madhur Sugar (1 kg),Staples & Cooking,Sugar & Salt,Madhur,1 kg,52.00,35.89,Non-perishable
+201,SKU00201,Madhur Sugar (2 kg),Staples & Cooking,Sugar & Salt,Madhur,2 kg,99.00,71.29,Non-perishable
+202,SKU00202,Fortune Sugar (500 g),Staples & Cooking,Sugar & Salt,Fortune,500 g,33.00,20.26,Non-perishable
+203,SKU00203,Fortune Sugar (1 kg),Staples & Cooking,Sugar & Salt,Fortune,1 kg,61.00,35.95,Non-perishable
+204,SKU00204,Fortune Sugar (2 kg),Staples & Cooking,Sugar & Salt,Fortune,2 kg,116.00,91.39,Non-perishable
+205,SKU00205,Daily Fresh Sugar (500 g),Staples & Cooking,Sugar & Salt,Daily Fresh,500 g,30.00,19.83,Non-perishable
+206,SKU00206,Daily Fresh Sugar (1 kg),Staples & Cooking,Sugar & Salt,Daily Fresh,1 kg,54.00,42.64,Non-perishable
+207,SKU00207,Daily Fresh Sugar (2 kg),Staples & Cooking,Sugar & Salt,Daily Fresh,2 kg,104.00,60.91,Non-perishable
+208,SKU00208,Surf Excel Detergent Powder (500 g),Household Essentials,Laundry,Surf Excel,500 g,83.00,63.98,Non-perishable
+209,SKU00209,Surf Excel Detergent Powder (1 kg),Household Essentials,Laundry,Surf Excel,1 kg,158.00,97.61,Non-perishable
+210,SKU00210,Surf Excel Detergent Powder (2 kg),Household Essentials,Laundry,Surf Excel,2 kg,298.00,229.49,Non-perishable
+211,SKU00211,Ariel Detergent Powder (500 g),Household Essentials,Laundry,Ariel,500 g,94.00,65.90,Non-perishable
+212,SKU00212,Ariel Detergent Powder (1 kg),Household Essentials,Laundry,Ariel,1 kg,178.00,119.50,Non-perishable
+213,SKU00213,Ariel Detergent Powder (2 kg),Household Essentials,Laundry,Ariel,2 kg,336.00,199.86,Non-perishable
+214,SKU00214,Tide Detergent Powder (500 g),Household Essentials,Laundry,Tide,500 g,102.00,64.57,Non-perishable
+215,SKU00215,Tide Detergent Powder (1 kg),Household Essentials,Laundry,Tide,1 kg,193.00,117.47,Non-perishable
+216,SKU00216,Tide Detergent Powder (2 kg),Household Essentials,Laundry,Tide,2 kg,365.00,223.19,Non-perishable
+217,SKU00217,Vim Dishwash Liquid (250 ml),Household Essentials,Dishwashing,Vim,250 ml,55.00,38.51,Non-perishable
+218,SKU00218,Vim Dishwash Liquid (500 ml),Household Essentials,Dishwashing,Vim,500 ml,100.00,56.30,Non-perishable
+219,SKU00219,Vim Dishwash Liquid (1 L),Household Essentials,Dishwashing,Vim,1 L,180.00,105.89,Non-perishable
+220,SKU00220,Pril Dishwash Liquid (250 ml),Household Essentials,Dishwashing,Pril,250 ml,51.00,37.57,Non-perishable
+221,SKU00221,Pril Dishwash Liquid (500 ml),Household Essentials,Dishwashing,Pril,500 ml,93.00,58.40,Non-perishable
+222,SKU00222,Pril Dishwash Liquid (1 L),Household Essentials,Dishwashing,Pril,1 L,168.00,95.93,Non-perishable
+223,SKU00223,Giffy Dishwash Liquid (250 ml),Household Essentials,Dishwashing,Giffy,250 ml,59.00,35.67,Non-perishable
+224,SKU00224,Giffy Dishwash Liquid (500 ml),Household Essentials,Dishwashing,Giffy,500 ml,108.00,80.83,Non-perishable
+225,SKU00225,Giffy Dishwash Liquid (1 L),Household Essentials,Dishwashing,Giffy,1 L,194.00,110.77,Non-perishable
+226,SKU00226,Lizol Floor Cleaner (500 ml),Household Essentials,Cleaning,Lizol,500 ml,81.00,48.19,Non-perishable
+227,SKU00227,Lizol Floor Cleaner (1 L),Household Essentials,Cleaning,Lizol,1 L,149.00,94.82,Non-perishable
+228,SKU00228,Lizol Floor Cleaner (2 L),Household Essentials,Cleaning,Lizol,2 L,264.00,207.40,Non-perishable
+229,SKU00229,Domex Floor Cleaner (500 ml),Household Essentials,Cleaning,Domex,500 ml,103.00,58.95,Non-perishable
+230,SKU00230,Domex Floor Cleaner (1 L),Household Essentials,Cleaning,Domex,1 L,191.00,131.48,Non-perishable
+231,SKU00231,Domex Floor Cleaner (2 L),Household Essentials,Cleaning,Domex,2 L,337.00,232.63,Non-perishable
+232,SKU00232,Colin Floor Cleaner (500 ml),Household Essentials,Cleaning,Colin,500 ml,83.00,60.16,Non-perishable
+233,SKU00233,Colin Floor Cleaner (1 L),Household Essentials,Cleaning,Colin,1 L,153.00,110.71,Non-perishable
+234,SKU00234,Colin Floor Cleaner (2 L),Household Essentials,Cleaning,Colin,2 L,271.00,198.08,Non-perishable
+235,SKU00235,Origami Tissue Paper (50 pcs),Household Essentials,Paper Goods,Origami,50 pcs,40.00,28.85,Non-perishable
+236,SKU00236,Origami Tissue Paper (100 pcs),Household Essentials,Paper Goods,Origami,100 pcs,71.00,40.35,Non-perishable
+237,SKU00237,Origami Tissue Paper (200 pcs),Household Essentials,Paper Goods,Origami,200 pcs,129.00,101.42,Non-perishable
+238,SKU00238,Premier Tissue Paper (50 pcs),Household Essentials,Paper Goods,Premier,50 pcs,43.00,32.24,Non-perishable
+239,SKU00239,Premier Tissue Paper (100 pcs),Household Essentials,Paper Goods,Premier,100 pcs,76.00,53.89,Non-perishable
+240,SKU00240,Premier Tissue Paper (200 pcs),Household Essentials,Paper Goods,Premier,200 pcs,139.00,88.20,Non-perishable
+241,SKU00241,Daily Fresh Tissue Paper (50 pcs),Household Essentials,Paper Goods,Daily Fresh,50 pcs,45.00,26.12,Non-perishable
+242,SKU00242,Daily Fresh Tissue Paper (100 pcs),Household Essentials,Paper Goods,Daily Fresh,100 pcs,79.00,45.57,Non-perishable
+243,SKU00243,Daily Fresh Tissue Paper (200 pcs),Household Essentials,Paper Goods,Daily Fresh,200 pcs,144.00,111.65,Non-perishable
+244,SKU00244,Colgate Toothpaste (50 g),Personal Care,Oral Care,Colgate,50 g,46.00,33.06,Non-perishable
+245,SKU00245,Colgate Toothpaste (100 g),Personal Care,Oral Care,Colgate,100 g,92.00,57.06,Non-perishable
+246,SKU00246,Colgate Toothpaste (200 g),Personal Care,Oral Care,Colgate,200 g,172.00,128.54,Non-perishable
+247,SKU00247,Pepsodent Toothpaste (50 g),Personal Care,Oral Care,Pepsodent,50 g,43.00,31.23,Non-perishable
+248,SKU00248,Pepsodent Toothpaste (100 g),Personal Care,Oral Care,Pepsodent,100 g,87.00,57.32,Non-perishable
+249,SKU00249,Pepsodent Toothpaste (200 g),Personal Care,Oral Care,Pepsodent,200 g,163.00,97.64,Non-perishable
+250,SKU00250,Sensodyne Toothpaste (50 g),Personal Care,Oral Care,Sensodyne,50 g,42.00,32.07,Non-perishable
+251,SKU00251,Sensodyne Toothpaste (100 g),Personal Care,Oral Care,Sensodyne,100 g,85.00,53.37,Non-perishable
+252,SKU00252,Sensodyne Toothpaste (200 g),Personal Care,Oral Care,Sensodyne,200 g,159.00,104.05,Non-perishable
+253,SKU00253,Dove Shampoo (80 ml),Personal Care,Hair Care,Dove,80 ml,66.00,52.04,Non-perishable
+254,SKU00254,Dove Shampoo (180 ml),Personal Care,Hair Care,Dove,180 ml,142.00,108.95,Non-perishable
+255,SKU00255,Dove Shampoo (340 ml),Personal Care,Hair Care,Dove,340 ml,258.00,188.92,Non-perishable
+256,SKU00256,Clinic Plus Shampoo (80 ml),Personal Care,Hair Care,Clinic Plus,80 ml,62.00,36.37,Non-perishable
+257,SKU00257,Clinic Plus Shampoo (180 ml),Personal Care,Hair Care,Clinic Plus,180 ml,133.00,81.97,Non-perishable
+258,SKU00258,Clinic Plus Shampoo (340 ml),Personal Care,Hair Care,Clinic Plus,340 ml,242.00,170.91,Non-perishable
+259,SKU00259,Pantene Shampoo (80 ml),Personal Care,Hair Care,Pantene,80 ml,62.00,45.18,Non-perishable
+260,SKU00260,Pantene Shampoo (180 ml),Personal Care,Hair Care,Pantene,180 ml,134.00,91.40,Non-perishable
+261,SKU00261,Pantene Shampoo (340 ml),Personal Care,Hair Care,Pantene,340 ml,245.00,145.49,Non-perishable
+262,SKU00262,Lux Bath Soap (75 g),Personal Care,Bath & Body,Lux,75 g,42.00,24.15,Non-perishable
+263,SKU00263,Lux Bath Soap (100 g),Personal Care,Bath & Body,Lux,100 g,64.00,44.88,Non-perishable
+264,SKU00264,Lux Bath Soap (4 pcs),Personal Care,Bath & Body,Lux,4 pcs,220.00,170.94,Non-perishable
+265,SKU00265,Dove Bath Soap (75 g),Personal Care,Bath & Body,Dove,75 g,41.00,24.79,Non-perishable
+266,SKU00266,Dove Bath Soap (100 g),Personal Care,Bath & Body,Dove,100 g,62.00,46.97,Non-perishable
+267,SKU00267,Dove Bath Soap (4 pcs),Personal Care,Bath & Body,Dove,4 pcs,216.00,148.61,Non-perishable
+268,SKU00268,Pears Bath Soap (75 g),Personal Care,Bath & Body,Pears,75 g,42.00,31.30,Non-perishable
+269,SKU00269,Pears Bath Soap (100 g),Personal Care,Bath & Body,Pears,100 g,64.00,36.33,Non-perishable
+270,SKU00270,Pears Bath Soap (4 pcs),Personal Care,Bath & Body,Pears,4 pcs,221.00,169.59,Non-perishable
+271,SKU00271,Nivea Body Lotion (100 ml),Personal Care,Skin Care,Nivea,100 ml,143.00,91.63,Non-perishable
+272,SKU00272,Nivea Body Lotion (200 ml),Personal Care,Skin Care,Nivea,200 ml,257.00,169.31,Non-perishable
+273,SKU00273,Nivea Body Lotion (400 ml),Personal Care,Skin Care,Nivea,400 ml,468.00,366.50,Non-perishable
+274,SKU00274,Vaseline Body Lotion (100 ml),Personal Care,Skin Care,Vaseline,100 ml,117.00,74.70,Non-perishable
+275,SKU00275,Vaseline Body Lotion (200 ml),Personal Care,Skin Care,Vaseline,200 ml,210.00,120.01,Non-perishable
+276,SKU00276,Vaseline Body Lotion (400 ml),Personal Care,Skin Care,Vaseline,400 ml,384.00,281.74,Non-perishable
+277,SKU00277,Himalaya Body Lotion (100 ml),Personal Care,Skin Care,Himalaya,100 ml,140.00,90.81,Non-perishable
+278,SKU00278,Himalaya Body Lotion (200 ml),Personal Care,Skin Care,Himalaya,200 ml,253.00,156.41,Non-perishable
+279,SKU00279,Himalaya Body Lotion (400 ml),Personal Care,Skin Care,Himalaya,400 ml,460.00,259.00,Non-perishable
+280,SKU00280,McCain French Fries (200 g),Frozen & Ready to Eat,Frozen Snacks,McCain,200 g,87.00,57.84,Perishable
+281,SKU00281,McCain French Fries (400 g),Frozen & Ready to Eat,Frozen Snacks,McCain,400 g,154.00,91.18,Perishable
+282,SKU00282,McCain French Fries (1 kg),Frozen & Ready to Eat,Frozen Snacks,McCain,1 kg,329.00,253.53,Perishable
+283,SKU00283,ITC French Fries (200 g),Frozen & Ready to Eat,Frozen Snacks,ITC,200 g,77.00,45.72,Perishable
+284,SKU00284,ITC French Fries (400 g),Frozen & Ready to Eat,Frozen Snacks,ITC,400 g,137.00,81.40,Perishable
+285,SKU00285,ITC French Fries (1 kg),Frozen & Ready to Eat,Frozen Snacks,ITC,1 kg,292.00,182.17,Perishable
+286,SKU00286,Fresh Harvest French Fries (200 g),Frozen & Ready to Eat,Frozen Snacks,Fresh Harvest,200 g,91.00,59.72,Perishable
+287,SKU00287,Fresh Harvest French Fries (400 g),Frozen & Ready to Eat,Frozen Snacks,Fresh Harvest,400 g,161.00,125.12,Perishable
+288,SKU00288,Fresh Harvest French Fries (1 kg),Frozen & Ready to Eat,Frozen Snacks,Fresh Harvest,1 kg,344.00,196.96,Perishable
+289,SKU00289,Amul Vanilla Ice Cream (100 ml),Frozen & Ready to Eat,Ice Cream,Amul,100 ml,39.00,28.75,Perishable
+290,SKU00290,Amul Vanilla Ice Cream (500 ml),Frozen & Ready to Eat,Ice Cream,Amul,500 ml,160.00,92.27,Perishable
+291,SKU00291,Amul Vanilla Ice Cream (1 L),Frozen & Ready to Eat,Ice Cream,Amul,1 L,288.00,215.73,Perishable
+292,SKU00292,Kwality Wall’s Vanilla Ice Cream (100 ml),Frozen & Ready to Eat,Ice Cream,Kwality Wall’s,100 ml,34.00,24.81,Perishable
+293,SKU00293,Kwality Wall’s Vanilla Ice Cream (500 ml),Frozen & Ready to Eat,Ice Cream,Kwality Wall’s,500 ml,142.00,85.88,Perishable
+294,SKU00294,Kwality Wall’s Vanilla Ice Cream (1 L),Frozen & Ready to Eat,Ice Cream,Kwality Wall’s,1 L,255.00,151.48,Perishable
+295,SKU00295,Havmor Vanilla Ice Cream (100 ml),Frozen & Ready to Eat,Ice Cream,Havmor,100 ml,39.00,30.42,Perishable
+296,SKU00296,Havmor Vanilla Ice Cream (500 ml),Frozen & Ready to Eat,Ice Cream,Havmor,500 ml,163.00,91.98,Perishable
+297,SKU00297,Havmor Vanilla Ice Cream (1 L),Frozen & Ready to Eat,Ice Cream,Havmor,1 L,292.00,175.36,Perishable
+298,SKU00298,MTR Ready Poha (60 g),Frozen & Ready to Eat,Ready Meals,MTR,60 g,34.00,23.63,Perishable
+299,SKU00299,MTR Ready Poha (100 g),Frozen & Ready to Eat,Ready Meals,MTR,100 g,55.00,39.35,Perishable
+300,SKU00300,MTR Ready Poha (200 g),Frozen & Ready to Eat,Ready Meals,MTR,200 g,98.00,61.39,Perishable
+301,SKU00301,Gits Ready Poha (60 g),Frozen & Ready to Eat,Ready Meals,Gits,60 g,44.00,29.61,Perishable
+302,SKU00302,Gits Ready Poha (100 g),Frozen & Ready to Eat,Ready Meals,Gits,100 g,72.00,44.37,Perishable
+303,SKU00303,Gits Ready Poha (200 g),Frozen & Ready to Eat,Ready Meals,Gits,200 g,127.00,84.72,Perishable
+304,SKU00304,ITC Ready Poha (60 g),Frozen & Ready to Eat,Ready Meals,ITC,60 g,46.00,29.29,Perishable
+305,SKU00305,ITC Ready Poha (100 g),Frozen & Ready to Eat,Ready Meals,ITC,100 g,75.00,58.29,Perishable
+306,SKU00306,ITC Ready Poha (200 g),Frozen & Ready to Eat,Ready Meals,ITC,200 g,132.00,94.85,Perishable
+307,SKU00307,Pampers Baby Diapers (10 pcs),Baby Care,Diapers,Pampers,10 pcs,191.00,124.43,Non-perishable
+308,SKU00308,Pampers Baby Diapers (24 pcs),Baby Care,Diapers,Pampers,24 pcs,435.00,291.24,Non-perishable
+309,SKU00309,Pampers Baby Diapers (48 pcs),Baby Care,Diapers,Pampers,48 pcs,838.00,655.85,Non-perishable
+310,SKU00310,Huggies Baby Diapers (10 pcs),Baby Care,Diapers,Huggies,10 pcs,182.00,143.02,Non-perishable
+311,SKU00311,Huggies Baby Diapers (24 pcs),Baby Care,Diapers,Huggies,24 pcs,415.00,319.91,Non-perishable
+312,SKU00312,Huggies Baby Diapers (48 pcs),Baby Care,Diapers,Huggies,48 pcs,799.00,576.13,Non-perishable
+313,SKU00313,MamyPoko Baby Diapers (10 pcs),Baby Care,Diapers,MamyPoko,10 pcs,177.00,106.99,Non-perishable
+314,SKU00314,MamyPoko Baby Diapers (24 pcs),Baby Care,Diapers,MamyPoko,24 pcs,404.00,276.70,Non-perishable
+315,SKU00315,MamyPoko Baby Diapers (48 pcs),Baby Care,Diapers,MamyPoko,48 pcs,779.00,590.09,Non-perishable
+316,SKU00316,Himalaya Baby Wipes (24 pcs),Baby Care,Baby Wipes,Himalaya,24 pcs,75.00,48.66,Non-perishable
+317,SKU00317,Himalaya Baby Wipes (72 pcs),Baby Care,Baby Wipes,Himalaya,72 pcs,167.00,99.74,Non-perishable
+318,SKU00318,Himalaya Baby Wipes (144 pcs),Baby Care,Baby Wipes,Himalaya,144 pcs,308.00,236.30,Non-perishable
+319,SKU00319,Mee Mee Baby Wipes (24 pcs),Baby Care,Baby Wipes,Mee Mee,24 pcs,78.00,58.34,Non-perishable
+320,SKU00320,Mee Mee Baby Wipes (72 pcs),Baby Care,Baby Wipes,Mee Mee,72 pcs,175.00,137.88,Non-perishable
+321,SKU00321,Mee Mee Baby Wipes (144 pcs),Baby Care,Baby Wipes,Mee Mee,144 pcs,322.00,247.05,Non-perishable
+322,SKU00322,Chicco Baby Wipes (24 pcs),Baby Care,Baby Wipes,Chicco,24 pcs,71.00,54.03,Non-perishable
+323,SKU00323,Chicco Baby Wipes (72 pcs),Baby Care,Baby Wipes,Chicco,72 pcs,159.00,124.91,Non-perishable
+324,SKU00324,Chicco Baby Wipes (144 pcs),Baby Care,Baby Wipes,Chicco,144 pcs,292.00,230.08,Non-perishable
+325,SKU00325,Pedigree Dry Dog Food (400 g),Pet Care,Pet Food,Pedigree,400 g,124.00,72.87,Non-perishable
+326,SKU00326,Pedigree Dry Dog Food (1 kg),Pet Care,Pet Food,Pedigree,1 kg,294.00,183.29,Non-perishable
+327,SKU00327,Pedigree Dry Dog Food (3 kg),Pet Care,Pet Food,Pedigree,3 kg,813.00,496.59,Non-perishable
+328,SKU00328,Drools Dry Dog Food (400 g),Pet Care,Pet Food,Drools,400 g,91.00,61.41,Non-perishable
+329,SKU00329,Drools Dry Dog Food (1 kg),Pet Care,Pet Food,Drools,1 kg,216.00,158.82,Non-perishable
+330,SKU00330,Drools Dry Dog Food (3 kg),Pet Care,Pet Food,Drools,3 kg,598.00,335.73,Non-perishable
+331,SKU00331,Purepet Dry Dog Food (400 g),Pet Care,Pet Food,Purepet,400 g,118.00,79.82,Non-perishable
+332,SKU00332,Purepet Dry Dog Food (1 kg),Pet Care,Pet Food,Purepet,1 kg,278.00,204.45,Non-perishable
+333,SKU00333,Purepet Dry Dog Food (3 kg),Pet Care,Pet Food,Purepet,3 kg,770.00,551.71,Non-perishable
+334,SKU00334,Whiskas Dry Cat Food (400 g),Pet Care,Pet Food,Whiskas,400 g,120.00,74.46,Non-perishable
+335,SKU00335,Whiskas Dry Cat Food (1 kg),Pet Care,Pet Food,Whiskas,1 kg,275.00,176.71,Non-perishable
+336,SKU00336,Whiskas Dry Cat Food (3 kg),Pet Care,Pet Food,Whiskas,3 kg,755.00,573.02,Non-perishable
+337,SKU00337,Drools Dry Cat Food (400 g),Pet Care,Pet Food,Drools,400 g,159.00,108.16,Non-perishable
+338,SKU00338,Drools Dry Cat Food (1 kg),Pet Care,Pet Food,Drools,1 kg,365.00,245.99,Non-perishable
+339,SKU00339,Drools Dry Cat Food (3 kg),Pet Care,Pet Food,Drools,3 kg,1001.00,712.70,Non-perishable
+340,SKU00340,Purepet Dry Cat Food (400 g),Pet Care,Pet Food,Purepet,400 g,149.00,101.97,Non-perishable
+341,SKU00341,Purepet Dry Cat Food (1 kg),Pet Care,Pet Food,Purepet,1 kg,342.00,257.79,Non-perishable
+342,SKU00342,Purepet Dry Cat Food (3 kg),Pet Care,Pet Food,Purepet,3 kg,937.00,736.55,Non-perishable
+343,SKU00343,Daily Fresh Garbage Bags (15 pcs),Others,Home Utility,Daily Fresh,15 pcs,43.00,26.29,Non-perishable
+344,SKU00344,Daily Fresh Garbage Bags (30 pcs),Others,Home Utility,Daily Fresh,30 pcs,80.00,51.01,Non-perishable
+345,SKU00345,Daily Fresh Garbage Bags (60 pcs),Others,Home Utility,Daily Fresh,60 pcs,148.00,83.10,Non-perishable
+346,SKU00346,Home Basics Garbage Bags (15 pcs),Others,Home Utility,Home Basics,15 pcs,52.00,34.35,Non-perishable
+347,SKU00347,Home Basics Garbage Bags (30 pcs),Others,Home Utility,Home Basics,30 pcs,98.00,65.43,Non-perishable
+348,SKU00348,Home Basics Garbage Bags (60 pcs),Others,Home Utility,Home Basics,60 pcs,181.00,128.80,Non-perishable
+349,SKU00349,Clean Living Garbage Bags (15 pcs),Others,Home Utility,Clean Living,15 pcs,52.00,35.94,Non-perishable
+350,SKU00350,Clean Living Garbage Bags (30 pcs),Others,Home Utility,Clean Living,30 pcs,98.00,67.10,Non-perishable
+351,SKU00351,Clean Living Garbage Bags (60 pcs),Others,Home Utility,Clean Living,60 pcs,180.00,123.38,Non-perishable
+352,SKU00352,Classmate Notebook (1 pc),Others,Stationery,Classmate,1 pc,41.00,28.68,Non-perishable
+353,SKU00353,Classmate Notebook (2 pcs),Others,Stationery,Classmate,2 pcs,77.00,53.16,Non-perishable
+354,SKU00354,Classmate Notebook (5 pcs),Others,Stationery,Classmate,5 pcs,181.00,106.19,Non-perishable
+355,SKU00355,Navneet Notebook (1 pc),Others,Stationery,Navneet,1 pc,45.00,31.27,Non-perishable
+356,SKU00356,Navneet Notebook (2 pcs),Others,Stationery,Navneet,2 pcs,84.00,64.98,Non-perishable
+357,SKU00357,Navneet Notebook (5 pcs),Others,Stationery,Navneet,5 pcs,195.00,128.90,Non-perishable
+358,SKU00358,Camlin Notebook (1 pc),Others,Stationery,Camlin,1 pc,35.00,19.65,Non-perishable
+359,SKU00359,Camlin Notebook (2 pcs),Others,Stationery,Camlin,2 pcs,65.00,49.79,Non-perishable
+360,SKU00360,Camlin Notebook (5 pcs),Others,Stationery,Camlin,5 pcs,152.00,113.19,Non-perishable
+361,SKU00361,Cycle Incense Sticks (20 pcs),Others,Pooja Essentials,Cycle,20 pcs,22.00,15.49,Non-perishable
+362,SKU00362,Cycle Incense Sticks (50 pcs),Others,Pooja Essentials,Cycle,50 pcs,47.00,30.84,Non-perishable
+363,SKU00363,Cycle Incense Sticks (100 pcs),Others,Pooja Essentials,Cycle,100 pcs,86.00,56.35,Non-perishable
+364,SKU00364,Mangaldeep Incense Sticks (20 pcs),Others,Pooja Essentials,Mangaldeep,20 pcs,28.00,16.94,Non-perishable
+365,SKU00365,Mangaldeep Incense Sticks (50 pcs),Others,Pooja Essentials,Mangaldeep,50 pcs,61.00,37.35,Non-perishable
+366,SKU00366,Mangaldeep Incense Sticks (100 pcs),Others,Pooja Essentials,Mangaldeep,100 pcs,110.00,68.27,Non-perishable
+367,SKU00367,Zed Black Incense Sticks (20 pcs),Others,Pooja Essentials,Zed Black,20 pcs,21.00,15.63,Non-perishable
+368,SKU00368,Zed Black Incense Sticks (50 pcs),Others,Pooja Essentials,Zed Black,50 pcs,46.00,30.96,Non-perishable
+369,SKU00369,Zed Black Incense Sticks (100 pcs),Others,Pooja Essentials,Zed Black,100 pcs,83.00,48.04,Non-perishable

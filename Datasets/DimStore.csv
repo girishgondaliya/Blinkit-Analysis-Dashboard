@@ -1,0 +1,91 @@
+StoreID,StoreName,City,State,Zone,Country,StoreSize,AreaSqFt,OperatingModel
+1,Delhi Dark Store 01,Delhi,Delhi,North,India,Medium,1055,Company Operated
+2,Delhi Dark Store 02,Delhi,Delhi,North,India,Compact,1233,Partner Operated
+3,Delhi Dark Store 03,Delhi,Delhi,North,India,Large,3146,Company Operated
+4,Delhi Dark Store 04,Delhi,Delhi,North,India,Large,3424,Company Operated
+5,Delhi Dark Store 05,Delhi,Delhi,North,India,Large,1170,Company Operated
+6,Delhi Dark Store 06,Delhi,Delhi,North,India,Large,4114,Company Operated
+7,Delhi Dark Store 07,Delhi,Delhi,North,India,Compact,3615,Company Operated
+8,Delhi Dark Store 08,Delhi,Delhi,North,India,Large,2755,Company Operated
+9,Delhi Dark Store 09,Delhi,Delhi,North,India,Compact,2102,Company Operated
+10,Delhi Dark Store 10,Delhi,Delhi,North,India,Compact,2449,Company Operated
+11,Gurugram Dark Store 01,Gurugram,Haryana,North,India,Medium,3441,Company Operated
+12,Gurugram Dark Store 02,Gurugram,Haryana,North,India,Medium,2983,Partner Operated
+13,Gurugram Dark Store 03,Gurugram,Haryana,North,India,Medium,3119,Partner Operated
+14,Gurugram Dark Store 04,Gurugram,Haryana,North,India,Compact,2333,Company Operated
+15,Gurugram Dark Store 05,Gurugram,Haryana,North,India,Medium,3099,Partner Operated
+16,Noida Dark Store 01,Noida,Uttar Pradesh,North,India,Medium,1651,Company Operated
+17,Noida Dark Store 02,Noida,Uttar Pradesh,North,India,Medium,1980,Partner Operated
+18,Noida Dark Store 03,Noida,Uttar Pradesh,North,India,Medium,3955,Company Operated
+19,Noida Dark Store 04,Noida,Uttar Pradesh,North,India,Large,3526,Partner Operated
+20,Jaipur Dark Store 01,Jaipur,Rajasthan,North,India,Compact,2536,Partner Operated
+21,Jaipur Dark Store 02,Jaipur,Rajasthan,North,India,Medium,2802,Partner Operated
+22,Jaipur Dark Store 03,Jaipur,Rajasthan,North,India,Medium,2138,Partner Operated
+23,Lucknow Dark Store 01,Lucknow,Uttar Pradesh,North,India,Large,4170,Partner Operated
+24,Lucknow Dark Store 02,Lucknow,Uttar Pradesh,North,India,Medium,3380,Partner Operated
+25,Lucknow Dark Store 03,Lucknow,Uttar Pradesh,North,India,Compact,1950,Partner Operated
+26,Mumbai Dark Store 01,Mumbai,Maharashtra,West,India,Medium,1402,Partner Operated
+27,Mumbai Dark Store 02,Mumbai,Maharashtra,West,India,Medium,3122,Company Operated
+28,Mumbai Dark Store 03,Mumbai,Maharashtra,West,India,Medium,996,Company Operated
+29,Mumbai Dark Store 04,Mumbai,Maharashtra,West,India,Medium,4169,Company Operated
+30,Mumbai Dark Store 05,Mumbai,Maharashtra,West,India,Medium,1772,Partner Operated
+31,Mumbai Dark Store 06,Mumbai,Maharashtra,West,India,Large,4150,Company Operated
+32,Mumbai Dark Store 07,Mumbai,Maharashtra,West,India,Medium,2257,Partner Operated
+33,Mumbai Dark Store 08,Mumbai,Maharashtra,West,India,Compact,4182,Partner Operated
+34,Mumbai Dark Store 09,Mumbai,Maharashtra,West,India,Medium,3559,Partner Operated
+35,Mumbai Dark Store 10,Mumbai,Maharashtra,West,India,Medium,2612,Company Operated
+36,Pune Dark Store 01,Pune,Maharashtra,West,India,Medium,957,Partner Operated
+37,Pune Dark Store 02,Pune,Maharashtra,West,India,Medium,1181,Company Operated
+38,Pune Dark Store 03,Pune,Maharashtra,West,India,Compact,3545,Partner Operated
+39,Pune Dark Store 04,Pune,Maharashtra,West,India,Compact,1170,Partner Operated
+40,Pune Dark Store 05,Pune,Maharashtra,West,India,Compact,2908,Partner Operated
+41,Ahmedabad Dark Store 01,Ahmedabad,Gujarat,West,India,Large,2663,Partner Operated
+42,Ahmedabad Dark Store 02,Ahmedabad,Gujarat,West,India,Medium,3154,Company Operated
+43,Ahmedabad Dark Store 03,Ahmedabad,Gujarat,West,India,Medium,4228,Partner Operated
+44,Ahmedabad Dark Store 04,Ahmedabad,Gujarat,West,India,Medium,963,Partner Operated
+45,Surat Dark Store 01,Surat,Gujarat,West,India,Compact,1184,Company Operated
+46,Surat Dark Store 02,Surat,Gujarat,West,India,Large,3783,Partner Operated
+47,Surat Dark Store 03,Surat,Gujarat,West,India,Large,2742,Partner Operated
+48,Vadodara Dark Store 01,Vadodara,Gujarat,West,India,Large,3816,Partner Operated
+49,Vadodara Dark Store 02,Vadodara,Gujarat,West,India,Medium,2293,Partner Operated
+50,Bengaluru Dark Store 01,Bengaluru,Karnataka,South,India,Large,1157,Partner Operated
+51,Bengaluru Dark Store 02,Bengaluru,Karnataka,South,India,Compact,3220,Partner Operated
+52,Bengaluru Dark Store 03,Bengaluru,Karnataka,South,India,Compact,4183,Partner Operated
+53,Bengaluru Dark Store 04,Bengaluru,Karnataka,South,India,Medium,3880,Partner Operated
+54,Bengaluru Dark Store 05,Bengaluru,Karnataka,South,India,Medium,2744,Company Operated
+55,Bengaluru Dark Store 06,Bengaluru,Karnataka,South,India,Large,1327,Partner Operated
+56,Bengaluru Dark Store 07,Bengaluru,Karnataka,South,India,Large,1733,Partner Operated
+57,Bengaluru Dark Store 08,Bengaluru,Karnataka,South,India,Compact,1310,Partner Operated
+58,Bengaluru Dark Store 09,Bengaluru,Karnataka,South,India,Medium,1168,Partner Operated
+59,Bengaluru Dark Store 10,Bengaluru,Karnataka,South,India,Medium,4262,Partner Operated
+60,Hyderabad Dark Store 01,Hyderabad,Telangana,South,India,Medium,1776,Company Operated
+61,Hyderabad Dark Store 02,Hyderabad,Telangana,South,India,Medium,2216,Partner Operated
+62,Hyderabad Dark Store 03,Hyderabad,Telangana,South,India,Compact,940,Partner Operated
+63,Hyderabad Dark Store 04,Hyderabad,Telangana,South,India,Medium,4112,Partner Operated
+64,Hyderabad Dark Store 05,Hyderabad,Telangana,South,India,Large,1886,Partner Operated
+65,Hyderabad Dark Store 06,Hyderabad,Telangana,South,India,Medium,1623,Company Operated
+66,Hyderabad Dark Store 07,Hyderabad,Telangana,South,India,Medium,3255,Company Operated
+67,Hyderabad Dark Store 08,Hyderabad,Telangana,South,India,Compact,4435,Company Operated
+68,Chennai Dark Store 01,Chennai,Tamil Nadu,South,India,Large,1722,Partner Operated
+69,Chennai Dark Store 02,Chennai,Tamil Nadu,South,India,Medium,3010,Partner Operated
+70,Chennai Dark Store 03,Chennai,Tamil Nadu,South,India,Medium,1427,Partner Operated
+71,Chennai Dark Store 04,Chennai,Tamil Nadu,South,India,Medium,1349,Company Operated
+72,Chennai Dark Store 05,Chennai,Tamil Nadu,South,India,Medium,1914,Company Operated
+73,Kochi Dark Store 01,Kochi,Kerala,South,India,Large,2944,Company Operated
+74,Kochi Dark Store 02,Kochi,Kerala,South,India,Medium,1371,Partner Operated
+75,Coimbatore Dark Store 01,Coimbatore,Tamil Nadu,South,India,Medium,1570,Partner Operated
+76,Coimbatore Dark Store 02,Coimbatore,Tamil Nadu,South,India,Large,2743,Partner Operated
+77,Kolkata Dark Store 01,Kolkata,West Bengal,East,India,Medium,1202,Company Operated
+78,Kolkata Dark Store 02,Kolkata,West Bengal,East,India,Compact,1574,Company Operated
+79,Kolkata Dark Store 03,Kolkata,West Bengal,East,India,Large,984,Partner Operated
+80,Kolkata Dark Store 04,Kolkata,West Bengal,East,India,Compact,4170,Partner Operated
+81,Kolkata Dark Store 05,Kolkata,West Bengal,East,India,Large,3807,Partner Operated
+82,Bhubaneswar Dark Store 01,Bhubaneswar,Odisha,East,India,Large,3935,Partner Operated
+83,Bhubaneswar Dark Store 02,Bhubaneswar,Odisha,East,India,Large,4399,Partner Operated
+84,Patna Dark Store 01,Patna,Bihar,East,India,Medium,1582,Partner Operated
+85,Patna Dark Store 02,Patna,Bihar,East,India,Medium,1841,Company Operated
+86,Indore Dark Store 01,Indore,Madhya Pradesh,Central,India,Medium,3603,Company Operated
+87,Indore Dark Store 02,Indore,Madhya Pradesh,Central,India,Large,1720,Partner Operated
+88,Indore Dark Store 03,Indore,Madhya Pradesh,Central,India,Medium,2404,Partner Operated
+89,Bhopal Dark Store 01,Bhopal,Madhya Pradesh,Central,India,Medium,1494,Partner Operated
+90,Bhopal Dark Store 02,Bhopal,Madhya Pradesh,Central,India,Medium,1351,Partner Operated
